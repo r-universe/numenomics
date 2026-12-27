@@ -1,0 +1,10 @@
+{
+  "id": 198072054,
+  "created_at": "2026-12-27T11:34:09.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["numenomics"]
+}
